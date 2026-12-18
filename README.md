@@ -50,6 +50,8 @@ The data intended for use with this program originated from EUMETSAT. The data c
 
 [https://uwmadison.box.com/s/cz3z56p6i6kzu73rpwoar6lsequv8txr](https://uwmadison.box.com/s/cz3z56p6i6kzu73rpwoar6lsequv8txr)
 
+Unzip and untar the data into the same directory where you plan to run the code. This will create the `storm_20261023_subset` directory, in which are found the `lac4` directory containining an entire local area coverage (LAC) view from IRS, as well as subsets of IRS, IASI, and IASI-NG in npz binary format.
+
 ## License
 
 [MIT](https://choosealicense.com/licenses/mit/)
