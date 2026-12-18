@@ -1,0 +1,7 @@
+storm_20261023/
+storm_20261023_subset/
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+*.png

@@ -1,0 +1,8 @@
+numpy
+scipy
+matplotlib
+cartopy
+PyQt5
+xarray
+h5netcdf
+netCDF4
