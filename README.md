@@ -50,4 +50,4 @@ In addition, the `RSP_OPE_BASEEV_MTS1+IRS_20260420121402_V3.h5` file is required
 ## Authors
 
 - Tim Wagner, Cooperative Institute for Meterological Satellite Studies, Space Science and Engineering Center, University of Wisconsin-Madison
-
+- Substantial contributions to this code were achieved through use of the Google Gemini assistant.
