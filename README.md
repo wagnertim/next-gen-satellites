@@ -22,6 +22,7 @@ These tools are designed for exploring hyperspectral and multispectral sounder d
 ├── irs_multispectral.py
 ├── RSP_OPE_BASEEV_MTS1+IRS_20260420121402_V3.h5
 └── storm_20261023_subset/
+    ├─lac4
     ├── iasi_subset.npz
     ├── iasi_ng_subset.npz
     └── irs_subset.npz
@@ -42,6 +43,13 @@ h5netcdf
 netCDF4
 ```
 In addition, the `RSP_OPE_BASEEV_MTS1+IRS_20260420121402_V3.h5` file is required to reconstruct the IRS radiances from their principal components. The software does this automatically upon loading. 
+
+## Data
+
+The data intended for use with this program originated from EUMETSAT. The data can be downloaded at the following link:
+
+[https://uwmadison.box.com/s/cz3z56p6i6kzu73rpwoar6lsequv8txr](https://uwmadison.box.com/s/cz3z56p6i6kzu73rpwoar6lsequv8txr)
+
 ## License
 
 [MIT](https://choosealicense.com/licenses/mit/)
